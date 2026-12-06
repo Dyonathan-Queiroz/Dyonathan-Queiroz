@@ -23,7 +23,7 @@
 - 🏢 Trabalho com **suporte de TI** no Supermercado Gavião, em Boa Vista – RR
 - 🚀 Desenvolvi **dois sistemas web que rodam em produção** na empresa: sistema de logística e controle de gastos de materias que não são de revenda 
 - 🗄️ Lido diariamente com o **ERP WinThor (TOTVS/Oracle)**, o que me deu uma base prática em **SQL e Oracle**
-- ✍️ Escrevo no meu blog sobre o que estou aprendendo, começando por uma série completa de **HTML5**
+- ✍️ Escrevo no meu blog sobre o que estou aprendendo.
 
 ---
 
@@ -81,19 +81,3 @@ Sistema de uso interno da diretoria para controlar os materiais que não são de
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-## ✍️ Últimos posts do blog
-
-<!-- BLOG-POST-LIST:START -->
-- [Visite o blog dyonathan.dev](https://dyonathan-dev.blogspot.com/)
-<!-- BLOG-POST-LIST:END -->
-
----
-
-## 🎯 Estudando agora
-
-- Arquitetura de software (SOLID, Clean Architecture)
-- Testes automatizados com `pytest`
-- Segurança de aplicações (OWASP Top 10)
